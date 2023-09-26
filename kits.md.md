@@ -104,10 +104,12 @@ is an equivalent player-only command, but using the player UUID allows the coold
 
 ### Autogranting
 
-Kits can be configured to be _autogranted_; such kits are given to players automatically on login, subject to normal cooldown requirements.
+Kits can be configured to be _auto-granted_; such kits are given to players automatically on login, subject to normal cooldown requirements.
 
 The `*` (forever) cooldown is quite useful with such kits, since it then becomes a "starter" kit; given to the player the first time they log in, and never again.
 
-You can configure if a kit is autogranted like this:
+You can configure if a kit is auto-granted like this:
 
-`/kit autogrant <kitname> <true|false>`
+`/kit set_autogrant <kitname> <true|false>`
+
+(kits are not autogranted by default)
