@@ -54,13 +54,15 @@ You should ensure there's enough space in the chest for the kit contents; if the
 
 ### Viewing
 
-You can list of the known kits with:
+You can see a list of the known kits with:
 
 `/kit list`
 
 You can view the contents of a kit (along with cooldowns and other information) with:
 
 `/kit show <kitname>`
+
+Note that the kits listed by `/kit list` can also clicked to run the `/kit show ...` command, as a convenience.
 
 ### Deleting
 
