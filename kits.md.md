@@ -62,7 +62,7 @@ You can view the contents of a kit (along with cooldowns and other information) 
 
 `/kit show <kitname>`
 
-Note that the kits listed by `/kit list` can also clicked to run the `/kit show ...` command, as a convenience.
+Note that the kits listed by `/kit list` can be clicked to run the `/kit show ...` command, as a convenience.
 
 ### Deleting
 
@@ -70,7 +70,7 @@ You can delete a kit with:
 
 `/kit delete <kitname>`
 
-There is no confirmation, so take care with this.
+There is no confirmation for this action, so take care.
 
 ## Cooldowns
 
