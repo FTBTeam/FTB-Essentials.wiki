@@ -12,9 +12,11 @@ There are three similar ways of creating a new kit:
 
 ### From the contents of a block
 
-Place the items you want in the kit (ensuring item counts are correct), then while looking at the block, type:
+Place the items you want in the kit (ensuring item counts are correct) into a Chest or similar inventory, then while looking at the block, type:
 
 `/kit create_from_block_inv <kitname>`
+
+Note that the command does take sided inventories into account (not important for chests, but might be for some other blocks).
 
 ### From your player inventory
 
@@ -34,7 +36,7 @@ This will create a kit from just the items on your hotbar. This could be conveni
 
 ## Giving Kits
 
-To give a kit to a player, run:
+To give a kit to one or more players, run:
 
 `/kit give <kitname> <players>`
 
@@ -44,11 +46,11 @@ Multiple players can be specified here, and the standard vanilla selectors work,
 
 would give `somekitname` to all players on the server.
 
-You can also put the contents of the kit into a chest. To do this, look at the chest and type:
+You can also put the contents of the kit into a chest or other inventory. To do this, look at the chest and type:
 
 `/kit put_in_block_inv <kitname>`
 
-You should ensure there's enough space in the chest for the kit contents; if there isn't then you may get a partial kit (Forge), or no items at all (Fabric).
+You should ensure there's enough space in the inventory for the kit contents; if there isn't then you may get a partial kit (Forge), or no items at all (Fabric).
 
 ## Managing Kits
 
@@ -62,7 +64,7 @@ You can view the contents of a kit (along with cooldowns and other information) 
 
 `/kit show <kitname>`
 
-Note that the kits listed by `/kit list` can be clicked to run the `/kit show ...` command, as a convenience.
+Note that the kits listed by `/kit list` can also be clicked to run the `/kit show ...` command, as a convenience.
 
 ### Deleting
 
@@ -74,7 +76,7 @@ There is no confirmation for this action, so take care.
 
 ## Cooldowns
 
-Kits can optionally be created with a _cooldown_, which is a time between how frequently kits can be given to players. Cooldowns are per-player.  Cooldown syntax is pretty simple; a number followed by one of `s`, `m`, `h`, `d` or `w` to indicate seconds, minutes, hours, days or weeks, respectively.  One special cooldown is `*`, which means "forever"; this can be used for kits which can only be given once per player.
+Kits can optionally be created with a _cooldown_, which is how frequently kits can be given to players. Cooldowns are per-player. Cooldown syntax is pretty simple; a number followed by one of `s`, `m`, `h`, `d` or `w` to indicate seconds, minutes, hours, days or weeks, respectively.  One special cooldown is `*`, which means "forever"; this can be used for kits which can only be given once per player.
 
 Example of creating a kit with a cooldown:
 
@@ -82,13 +84,13 @@ Example of creating a kit with a cooldown:
 
 creates a kit which can be given to players not more often than every 3 hours.
 
-The cooldown of an existing kit can easily be modified:
+The cooldown of an existing kit can easily be modified later, if needed:
 
 `/kit cooldown <kitname> <new-cooldown>`
 
 ### Resetting Cooldowns
 
-It is possible to reset the cooldown for a player, to allow them to immediately receive a kit again:
+It is possible to reset the current kit cooldown for a kit, to allow players to immediately receive a kit again:
 
 `/kit reset_cooldown <kitname>`
 
@@ -96,7 +98,7 @@ resets the cooldown of a kit for _all_ players (including offline players);
 
 `/kit reset_cooldown <kitname> <player-name>`
 
-resets the cooldown of a kit for the given player only;
+resets the cooldown of a kit for the given (online) player only;
 
 `/kit reset_cooldown <kitname> <player-uuid>`
 
